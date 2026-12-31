@@ -1,0 +1,10 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V3",
+  "id": "gpu_roofline_lut_wasm",
+  "pkg_name": "gpu-roofline-lut-wasm",
+  "wasm_file": "gpu_roofline_lut_wasm.wasm",
+  "wasm_bytes": 3110,
+  "wasm_sha256": "6dfd2fc9277ea240ee9a68b3b9f18f8d8e36125d4e602015be1512cf1e52e6c4",
+  "zero_imports": true,
+  "sterile_leaks": 0
+}
